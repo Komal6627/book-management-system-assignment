@@ -1,0 +1,88 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "genre": "Fiction",
+      "publicationYear": 1925
+    },
+    {
+      "id": "2",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "genre": "Fiction",
+      "publicationYear": 1960
+    },
+    {
+      "id": "3",
+      "title": "A Brief History of Time",
+      "author": "Stephen Hawking",
+      "genre": "Science",
+      "publicationYear": 1988
+    },
+    {
+      "id": "4",
+      "title": "Sapiens: A Brief History of Humankind",
+      "author": "Yuval Noah Harari",
+      "genre": "History",
+      "publicationYear": 2011
+    },
+    {
+      "id": "5",
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "genre": "Fantasy",
+      "publicationYear": 1937
+    },
+    {
+      "id": "6",
+      "title": "Gone Girl",
+      "author": "Gillian Flynn",
+      "genre": "Mystery",
+      "publicationYear": 2012
+    },
+    {
+      "id": "7",
+      "title": "Educated",
+      "author": "Tara Westover",
+      "genre": "Biography",
+      "publicationYear": 2018
+    },
+    {
+      "id": "8",
+      "title": "1984",
+      "author": "George Orwell",
+      "genre": "Fiction",
+      "publicationYear": 1949
+    },
+    {
+      "id": "9",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "genre": "Fiction",
+      "publicationYear": 1988
+    },
+    {
+      "id": "10",
+      "title": "Cosmos",
+      "author": "Carl Sagan",
+      "genre": "Science",
+      "publicationYear": 1980
+    },
+    {
+      "title": "The World of Facts",
+      "author": "Russell Ash",
+      "genre": "Science",
+      "publicationYear": 1947,
+      "id": "ANkQk__BC7A"
+    },
+    {
+      "title": "When Love Is Unspoken: A Sweet Friends To Lovers",
+      "author": "Mari Hernan",
+      "genre": "Romance",
+      "publicationYear": 2025,
+      "id": "FEEutkytIrU"
+    }
+  ]
+}
